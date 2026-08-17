@@ -1,0 +1,5 @@
+chroma_db/ 
+data/*.pdf 
+data/*.docx 
+data/*.txt 
+__pycache__/ 

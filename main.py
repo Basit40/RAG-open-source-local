@@ -142,7 +142,7 @@ data = {
     "contexts": [[doc.page_content for doc in retrieved_docs]],
 
     # REQUIRED FOR RECALL
-    "ground_truth": ["Provide correct expected answer here"]
+    "ground_truth": ["A Novel Loss Function for Self-Supervised Contrastive Learning in Brain-Computer Interface Systems"]
 }
 
 dataset = Dataset.from_dict(data)
